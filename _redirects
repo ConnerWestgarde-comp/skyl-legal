@@ -1,0 +1,7 @@
+# Cloudflare Pages redirects
+# Trailing-slash handling and legacy URL fallbacks
+
+/privacy.html        /privacy/
+/terms.html          /terms/
+/PRIVACY_POLICY      /privacy/
+/TERMS_OF_SERVICE    /terms/
